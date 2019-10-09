@@ -12,7 +12,7 @@
 * в последующие три месяца: 5000
 * в первый год: 10000
 ## Ключевые требования:
-![](https://i.ibb.co/51WsmVp/critical-to-quality-tree-839v-T.png)
+<a href="https://ibb.co/5GShFyL"><img src="https://i.ibb.co/4KXRdGp/Critical-to-Quality-Tree.png" alt="Critical-to-Quality-Tree" border="0"></a><br /><a target='_blank' href='https://ru.imgbb.com/'>показать картинку</a><br />
 ## Команда проекта:
 Product owner: Мосин Владислав  
 Scrum master: Селищев Виталий  
