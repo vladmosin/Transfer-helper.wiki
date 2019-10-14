@@ -52,7 +52,7 @@ Scrum master: Селищев Виталий
 Итого: 9 млн
 ## Пользовательский интерфейс
 1. Макет экранов: https://ninjamock.com/s/86VWSFx
-2. Диаграмма активностей: 
+2. Диаграмма активностей: https://www.lucidchart.com/documents/edit/f3be13bd-89e5-4adc-af87-3f4ebe0e624b/0_0?beaconFlowId=923DA9412B6336C2
 ## Основные информационные ресурсы:
 1. https://www.pivotaltracker.com/n/projects/2400426
 2. https://github.com/vladmosin/Transfer-helper
