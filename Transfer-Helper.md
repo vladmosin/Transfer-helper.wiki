@@ -51,8 +51,8 @@ Scrum master: Селищев Виталий
 6. Непредвиденные расходы: 2 млн  
 Итого: 9 млн
 ## Пользовательский интерфейс
-1. Диаграмма активностей: https://ninjamock.com/s/86VWSFx
-2. Таблица: 
+1. Макет экранов: https://ninjamock.com/s/86VWSFx
+2. Диаграмма активностей: 
 ## Основные информационные ресурсы:
 1. https://www.pivotaltracker.com/n/projects/2400426
 2. https://github.com/vladmosin/Transfer-helper
