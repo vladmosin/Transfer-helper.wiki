@@ -50,6 +50,9 @@ Scrum master: Селищев Виталий
 5. Рекламный бюджет: 1 млн
 6. Непредвиденные расходы: 2 млн  
 Итого: 9 млн
+## Пользовательский интерфейс
+1. Диаграмма активностей: https://ninjamock.com/s/86VWSFx
+2. Таблица: 
 ## Основные информационные ресурсы:
 1. https://www.pivotaltracker.com/n/projects/2400426
 2. https://github.com/vladmosin/Transfer-helper
