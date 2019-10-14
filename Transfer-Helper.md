@@ -29,7 +29,6 @@
 
 Аналитика о себе
 
-![](https://i.ibb.co/51WsmVp/critical-to-quality-tree-839v-T.png)
 ## Команда проекта:
 Product owner: Мосин Владислав  
 Scrum master: Селищев Виталий  
