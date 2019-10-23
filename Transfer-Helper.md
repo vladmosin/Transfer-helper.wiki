@@ -54,7 +54,7 @@ Scrum master: Селищев Виталий
 1. Макет экранов: https://ninjamock.com/s/86VWSFx
 2. Диаграмма активностей: https://www.lucidchart.com/invitations/accept/1642f44a-5221-4ade-8eab-e25d06883a39
 ## Риски
-https://docs.google.com/document/d/1FCEUqVYG2IQaX0OVLxVopF62yHP98D8eTZqDXCxdAZA/edit
+https://docs.google.com/document/d/1FCEUqVYG2IQaX0OVLxVopF62yHP98D8eTZqDXCxdAZA/edit?usp=sharing
 ## Основные информационные ресурсы:
 1. https://www.pivotaltracker.com/n/projects/2400426
 2. https://github.com/vladmosin/Transfer-helper
